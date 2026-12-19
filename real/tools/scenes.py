@@ -49,3 +49,4 @@ S.update({
 's_F':(_nbn('light-filled'),(.52,.18),SP,14),
 's_G':(_nbn('blank-frame-w'),(.40,.45),SP,10),
 })
+S.update({'k_C':('/home/claude/env/new4/nursery-crib-teddy-tall-frame.jpg',(.43,.34),['kids'],14)})  # Envato Dec 18, Erik picked C
